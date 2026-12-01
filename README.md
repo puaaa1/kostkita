@@ -1,6 +1,6 @@
 # kostkita
 
-Tugas kelompok pembuatan website cari kos di Malang (versi mobile).
+Tugas kelompok pembuatan website cari kos di Malang.
 
 Kelompok: 1
 
