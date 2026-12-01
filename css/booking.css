@@ -160,3 +160,16 @@
   .bk-langkah span { font-size: 10.5px; }
   .bk-bawah { gap: 14px; padding-left: 16px; padding-right: 16px; }
 }
+
+/* ===== Desktop (>= 768px): kartu DP sejajar kartu pertama + tombol lebih besar ===== */
+@media (min-width: 768px) {
+  /* <main> dibuat "tembus" ke grid, supaya kartu DP bisa mulai di baris kartu pertama
+     (baris 1 = judul, baris 2 = indikator langkah, baris 3 = kartu pertama) */
+  .app.bk-app:has(.bk-bawah) { row-gap: 0; align-content: start; }
+  .bk-app:has(.bk-bawah) > main { display: contents; }
+  .bk-app:has(.bk-bawah) > main > * { grid-column: 1; }
+  .app.bk-app:has(.bk-bawah) .bk-bawah { grid-row: 3 / span 20; }
+
+  /* Tombol di kartu DP: padding 20px atas-bawah */
+  .bk-bawah .bk-tombol { flex: none; height: auto; padding: 20px 0; }
+}
